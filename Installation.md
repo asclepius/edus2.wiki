@@ -16,7 +16,7 @@ mplayer-devel was used with the mencoder_extras and x11 options:
 
 ## Acquiring the EDUS2 software
 
-The source code is available on github.[http://asclepius.github.com/edus2](http://asclepius.github.com/edus2)
+The source code is available on github.[https://github.com/asclepius/edus2](https://github.com/asclepius/edus2)
 
 A bootable DVD is in the works based on Ubuntu linux that will simply require the user to boot the DVD and connect a scanner.
 
