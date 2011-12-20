@@ -1,3 +1,3 @@
-## Scans submitted by Paul Olszynski
+For my album of emergency department ultrasound images see [http://vimeo.com/album/1783385](http://vimeo.com/album/1783385).  These videos are licensed under the creative commons, non-commercial, share-alike license.
 
-List to be started...
+For a group that contains any EDUS related uploaded videos please see [http://vimeo.com/groups/edus](http://vimeo.com/groups/edus).  Feel free to upload your own videos to this group as well.
