@@ -1,6 +1,6 @@
 Welcome to the edus2 wiki. 
 
-## Installation
+## [[Installation]]
 
 See the provided [[Installation]] page for an overview of setting up your own system.
 
