@@ -1,3 +1,5 @@
+This page will detail everything needed to setup and use your own edus2 system.  It is fairly involved.  This wiki will start out fairly bare, as questions arise, as well as interest in the system, the answers will be added here.
+
 ## Required hardware
 
 * Laptop or computer running any OS compatible with X11 and MPlayer
