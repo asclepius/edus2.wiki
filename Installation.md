@@ -23,6 +23,7 @@ The source code is available on github.[https://github.com/asclepius/edus2](http
 
 A bootable DVD is in the works based on Ubuntu linux that will simply require the user to boot the DVD and connect a scanner.
 
+<a name="steps" />
 ## Step-by-step installation instructions
 
 Follow the steps here to get your system going.
