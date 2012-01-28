@@ -4,3 +4,10 @@
 * An [Olimex 125 kHz RFID reader](http://www.sparkfun.com/products/8856)
 * Compatible 125 kHz RFID tags such as these [wallet-card style](http://search.digikey.com/us/en/products/28141/28141-ND/1774533) ones, or these [disc-shaped](http://search.digikey.com/us/en/products/32397/32397-ND/2666924) ones
 * You will also need a [USB extension cable](http://www.sparkfun.com/products/517)
+
+## Probe Design
+
+You will likely want to create a more realistic probe for the sim lab.  A few ideas include:
+
+* Cutting one out of wood and fixing the RFID reader to this
+* Resin casting a real probe and embedding the reader inside this.  This would make an excellent probe but is more involved.  If this [little kid](http://blog.makezine.com/2011/01/12/simple-molding-and-casting-for-toy/) can make a resin cast of her toys you can make one of your probe.  _We are not responsible for any probes destroyed in this process!_
