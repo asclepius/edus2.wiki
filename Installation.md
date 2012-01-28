@@ -3,7 +3,7 @@ This page will detail everything needed to setup and use your own edus2 system. 
 ## Required hardware
 
 * Laptop or computer running any OS compatible with X11 and MPlayer
-* An Olimex MOD-RFID125 RFID reader
+* An [Olimex 125 kHz RFID reader](http://www.sparkfun.com/products/8856)
 * Compatible 125 kHz RFID tags
 
 ## Required software
@@ -22,3 +22,10 @@ The source code is available on github.[https://github.com/asclepius/edus2](http
 
 A bootable DVD is in the works based on Ubuntu linux that will simply require the user to boot the DVD and connect a scanner.
 
+## Step-by-step installation instructions
+
+Follow the steps here to get your system going.
+
+### Step 0:  Get the supplies
+
+Order yourself the stuff listed above.
