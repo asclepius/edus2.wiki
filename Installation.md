@@ -23,7 +23,6 @@ The source code is available on github.[https://github.com/asclepius/edus2](http
 
 A bootable DVD is in the works based on Ubuntu linux that will simply require the user to boot the DVD and connect a scanner.
 
-<a name="steps" />
 ## Step-by-step installation instructions
 
 Follow the steps here to get your system going.
@@ -41,3 +40,5 @@ This software was originally tested on Ubuntu 11.04
 * Burn the iso to a DVD, the method to do this varies with operating system
 
 * For full details on installing Ubuntu check out the [Ubuntu installation documentation](https://help.ubuntu.com/community/Installation)
+
+* _NOTE:_ Remember to record your username and password somewhere safe.  For the truly bold, you can configure Ubuntu to boot directly into your user account so you don't have to type in this password every sim.  If you decide to do this you still need the password to change system settings in the future.
