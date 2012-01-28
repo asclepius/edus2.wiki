@@ -6,7 +6,7 @@ See the provided [[Installation]] page for an overview of setting up your own sy
 
 ## [[Hardware]]
 
-The [[Hardware]] page has a list of required hardware and links to place you can obtain it.
+The [[Hardware]] page has a list of required hardware and links to place you can obtain it.  It also includes some suggestions for creating more realistic probes.  Please add your own solutions here so that others might use them.
 
 ## [[Scans]]
 
