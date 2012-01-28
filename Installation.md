@@ -30,3 +30,13 @@ Follow the steps here to get your system going.
 ### Step 0:  Get the supplies
 
 Order yourself the stuff listed above.
+
+### Step 1: Download and install Ubuntu
+
+This software was originally tested on Ubuntu 11.04
+
+* Go [here](http://www.ubuntu.com/download/ubuntu/download) and download the iso file
+
+* Burn the iso to a DVD, the method to do this varies with operating system
+
+* For full details on installing Ubuntu check out the [Ubuntu installation documentation](https://help.ubuntu.com/community/Installation)
