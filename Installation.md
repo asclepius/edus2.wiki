@@ -22,10 +22,12 @@ This software was originally tested on Ubuntu 11.04
 
 This step requires some knowledge of using linux and the command line, but an attempt has been made to simplify it for the non-hacker
 
-* Open the Terminal application TODO: Insert picture, you may want to update the software sources to make sure any security holes are fixed
-    sudo apt-get update
-    sudo apt-get upgrade
+* Open the Terminal application TODO: Insert picture, you may want to update the software sources to make sure any security holes are fixed (you can copy and paste this code into the Terminal if you are viewing this on Ubuntu):
 
-* From here you need to run some commands to install the software, first install mplayer, this application will play the video for us
-    sudo apt-get install mplayer
+        sudo apt-get update
+        sudo apt-get upgrade
+
+* From here you need to run some commands to install the software, first install mplayer, this application will play the video for us:
+
+        sudo apt-get install mplayer
 
