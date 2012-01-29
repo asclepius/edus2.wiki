@@ -1,3 +1,6 @@
+# NOT FINISHED YET
+This page will be complete shortly.  The video hosting needs to be updated yet.
+
 This page will detail everything needed to setup and use your own edus2 system.  It is fairly involved.  This wiki will start out fairly bare, as questions arise, as well as interest in the system, the answers will be added here.
 
 ## Step-by-step instructions to get your system going
@@ -41,7 +44,13 @@ This step requires some knowledge of using linux and the command line, but an at
         git clone https://asclepius@github.com/asclepius/edus2.git
 
 * mplayer.py needs to be installed from the code we just downloaded.  Enter the directory and run the setup script:
+
         cd ~/src/mplayer.py/
         sudo python setup.py install
 
-        
+* Now we can run the program.  Some final setup steps remain.  They will be added after the videos have been posted.
+
+        cd ~/src/edus2
+        ./EDUS2_wrapper.sh
+
+* To be continued...
