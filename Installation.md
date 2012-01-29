@@ -1,4 +1,4 @@
-# NOT FINISHED YET
+NOT FINISHED YET
 This page will be complete shortly.  The video hosting needs to be updated yet.
 
 This page will detail everything needed to setup and use your own edus2 system.  It is fairly involved.  This wiki will start out fairly bare, as questions arise, as well as interest in the system, the answers will be added here.
