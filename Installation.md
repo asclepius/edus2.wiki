@@ -1,8 +1,6 @@
 This page will detail everything needed to setup and use your own edus2 system.  It is fairly involved.  This wiki will start out fairly bare, as questions arise, as well as interest in the system, the answers will be added here.
 
-## Step-by-step installation instructions
-
-Follow the steps here to get your system going.
+## Step-by-step instructions to get your system going
 
 ### Step 0:  Get the supplies
 
