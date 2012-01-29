@@ -52,7 +52,7 @@ This step requires some knowledge of using linux and the command line, but an at
         cd ~/src/
         git clone https://asclepius@github.com/asclepius/edus2_video.git
 
-### Configure the program
+### Step 4: Configure the program
 
 Now we need to setup the RFID cards you purchased so that the edus2 software recognizes them and brings up the scans desired.  
 
