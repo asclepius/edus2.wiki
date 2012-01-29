@@ -7,7 +7,7 @@ This page will detail everything needed to setup and use your own edus2 system. 
 
 ### Step 0:  Get the supplies
 
-Order yourself the stuff listed above.
+Order yourself the stuff listed on the [[Hardware]] page.
 
 ### Step 1: Download and install Ubuntu
 
