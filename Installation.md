@@ -21,7 +21,7 @@ This software was originally tested on Ubuntu 11.04
 
 * _NOTE:_ Remember to record your username and password somewhere safe.  For the truly bold, you can configure Ubuntu to boot directly into your user account so you don't have to type in this password every sim.  If you decide to do this you still need the password to change system settings in the future.
 
-### Step 2: Install the prerequisite software
+### Step 2: Install the prerequisite Ubuntu software
 
 This step requires some knowledge of using linux and the command line, but an attempt has been made to simplify it for the non-hacker
 
@@ -35,7 +35,9 @@ This step requires some knowledge of using linux and the command line, but an at
         sudo apt-get install mplayer
         sudo apt-get install git
 
-* Now clone the repositories needed from github.  This includes the py-mplayer bindings that edus2 uses to control mplayer from within the application as well as the edus2 code itself:
+### Step 3:  Clone and install the software from github
+
+* Clone the repositories needed from github.  This includes the py-mplayer bindings that edus2 uses to control mplayer from within the application as well as the edus2 code itself:
 
         cd ~
         mkdir src
