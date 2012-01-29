@@ -27,7 +27,17 @@ This step requires some knowledge of using linux and the command line, but an at
         sudo apt-get update
         sudo apt-get upgrade
 
-* From here you need to run some commands to install the software, first install mplayer, this application will play the video for us:
+* From here you need to run some commands to install the software that the edus2 application needs installed to work.  Mplayer will play the video for us; git is used to download the code from github:
 
         sudo apt-get install mplayer
+        sudo apt-get install git
 
+* Now clone the repositories needed from github.  This includes the py-mplayer bindings that edus2 uses to control mplayer from within the application as well as the edus2 code itself:
+
+        cd ~
+        mkdir src
+        cd src
+        git clone https://github.com/baudm/mplayer.py.git
+        git clone https://asclepius@github.com/asclepius/edus2.git
+
+        
