@@ -1,6 +1,3 @@
-NOT FINISHED YET
-This page will be complete shortly.  The video hosting needs to be updated yet.
-
 This page will detail everything needed to setup and use your own edus2 system.  It is fairly involved.  This wiki will start out fairly bare, as questions arise, as well as interest in the system, the answers will be added here.
 
 ## Step-by-step instructions to get your system going
@@ -55,7 +52,22 @@ This step requires some knowledge of using linux and the command line, but an at
         cd ~/src/
         git clone https://asclepius@github.com/asclepius/edus2_video.git
 
-* Now we can run the program.
+### Configure the program
+
+Now we need to setup the RFID cards you purchased so that the edus2 software recognizes them and brings up the scans desired.  
+
+* First label the cards for each scan you want, the names of all the scans are listed on the [edus2_video](https://github.com/asclepius/edus2_video) page.  You might as well label all 27 wallet sized cards.
+
+* Fire up the software:
 
         cd ~/src/edus2
         ./EDUS2_wrapper.sh
+
+* For each card you must do the following (a simplification to this process is on going):
+    * Click "Settings"
+    * Click "Add"
+    * Type the scan name in
+    * Scan the card with your USB connected probe
+    * Select the file associated with that name
+    * Click "Apply"
+
