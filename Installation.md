@@ -40,4 +40,8 @@ This step requires some knowledge of using linux and the command line, but an at
         git clone https://github.com/baudm/mplayer.py.git
         git clone https://asclepius@github.com/asclepius/edus2.git
 
+* mplayer.py needs to be installed from the code we just downloaded.  Enter the directory and run the setup script:
+        cd ~/src/mplayer.py/
+        sudo python setup.py install
+
         
