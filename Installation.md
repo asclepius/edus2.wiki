@@ -50,9 +50,12 @@ This step requires some knowledge of using linux and the command line, but an at
         cd ~/src/mplayer.py/
         sudo python setup.py install
 
-* Now we can run the program.  Some final setup steps remain.  They will be added after the videos have been posted.
+* Finally, we can download the videos from github (see the [[Scans]] page for accessing the videos individually:
+        
+        cd ~/src/
+        git clone https://asclepius@github.com/asclepius/edus2_video.git
+
+* Now we can run the program.
 
         cd ~/src/edus2
         ./EDUS2_wrapper.sh
-
-* To be continued...
