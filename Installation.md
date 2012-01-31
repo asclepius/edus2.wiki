@@ -40,7 +40,7 @@ This step requires some knowledge of using linux and the command line, but an at
         mkdir src
         cd src
         git clone https://github.com/baudm/mplayer.py.git
-        git clone https://asclepius@github.com/asclepius/edus2.git
+        git clone https://github.com/asclepius/edus2.git
 
 * mplayer.py needs to be installed from the code we just downloaded.  Enter the directory and run the setup script:
 
@@ -50,7 +50,7 @@ This step requires some knowledge of using linux and the command line, but an at
 * Finally, we can download the videos from github (see the [[Scans]] page for accessing the videos individually:
         
         cd ~/src/
-        git clone https://asclepius@github.com/asclepius/edus2_video.git
+        git clone https://github.com/asclepius/edus2_video.git
 
 ### Step 4: Configure the program
 
