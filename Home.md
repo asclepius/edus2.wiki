@@ -1,5 +1,7 @@
 Welcome to the edus2 wiki. 
 
+To edit the wiki, just sign up for a github account [here](https://github.com/signup/free).
+
 ## [[Installation]]
 
 See the provided [[Installation]] page for an overview of setting up your own system.
