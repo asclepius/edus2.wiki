@@ -37,7 +37,7 @@ This step requires some knowledge of using linux and the command line, but an at
 
         mplayer
 
-[NB: In Ubuntu 10.04 LTS mplayer may not start and you may see a 'relocation' error in the terminal screen.  This is a bug but it is easily worked around by installing a newer version of mplayer.  Go here https://launchpad.net/~rvm/+archive/mplayer and follow then instructions for adding the ppa (Click 'Read about installing') and then install mplayer.  Test again that mplayer works.]
+[NB: In Ubuntu 10.04 LTS mplayer may not start and you may see a 'relocation' error in the terminal screen.  This is a bug but it is easily worked around by installing a newer version of mplayer.  Go here https://launchpad.net/~rvm/+archive/mplayer and follow the instructions for adding the ppa (Click 'Read about installing') and then install mplayer.  Test again that mplayer works.]
 
 ### Step 3:  Clone and install the software from github
 
@@ -59,10 +59,11 @@ This step requires some knowledge of using linux and the command line, but an at
         cd ~/src/
         git clone https://github.com/asclepius/edus2_video.git
 
-[Ubuntu 10.04 additional note. The EDUS2 program requests that Gtk+ 2.4 is installed.  Ubuntu 10.04 has Gtk+ 2.20 and thus the program will not run.  This is easily fixed by editing line 3 in ~/src/edus2/EDUS2.glade to say <requires lib="gtk+" version="2.20"/> rather than version="2.24"
+[Ubuntu 10.04 additional note. The EDUS2 program requests that Gtk+ 2.4 is installed.  Ubuntu 10.04 has Gtk+ 2.20 and thus the program will not run.  This is easily fixed by editing line 3 in ~/src/edus2/EDUS2.glade to say requires lib="gtk+" version="2.20" rather than lib="gtk+" version="2.24"
 
         cd ~/src/edus2
         gedit EDUS2.glade
+
 then change the version for gtk+ on the 3rd line.   Save and exit.]
 
 
