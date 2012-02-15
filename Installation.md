@@ -8,7 +8,8 @@ Order yourself the stuff listed on the [[Hardware]] page.
 
 ### Step 1: Download and install Ubuntu
 
-This software was originally tested on Ubuntu 11.04 (NB: see added notes for installing on (the older) Ubuntu 10.04 LTS (Lucid Lynx)
+This software was originally tested on Ubuntu 11.04 
+[NB: see added notes for installing on (the older) Ubuntu 10.04 LTS (Lucid Lynx)]
 
 * Go [here](http://www.ubuntu.com/download/ubuntu/download) and download the iso file
 
