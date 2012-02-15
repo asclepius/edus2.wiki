@@ -8,7 +8,7 @@ Order yourself the stuff listed on the [[Hardware]] page.
 
 ### Step 1: Download and install Ubuntu
 
-This software was originally tested on Ubuntu 11.04
+This software was originally tested on Ubuntu 11.04 (NB: see added notes for installing on (the older) Ubuntu 10.04 LTS (Lucid Lynx)
 
 * Go [here](http://www.ubuntu.com/download/ubuntu/download) and download the iso file
 
@@ -32,6 +32,12 @@ This step requires some knowledge of using linux and the command line, but an at
         sudo apt-get install mplayer
         sudo apt-get install git
 
+* Test mplayer, the following command should result in a movie player starting:
+
+        mplayer
+
+[NB: In Ubuntu 10.04 LTS mplayer may not start and you may see a 'relocation' error in the terminal screen.  This is a bug but it is easily worked around by installing a newer version of mplayer.  Go here https://launchpad.net/~rvm/+archive/mplayer and follow then instructions for adding the ppa (Click 'Read about installing') and then install mplayer.  Test again that mplayer works.]
+
 ### Step 3:  Clone and install the software from github
 
 * Clone the repositories needed from github.  This includes the py-mplayer bindings that edus2 uses to control mplayer from within the application as well as the edus2 code itself:
@@ -51,6 +57,13 @@ This step requires some knowledge of using linux and the command line, but an at
         
         cd ~/src/
         git clone https://github.com/asclepius/edus2_video.git
+
+[Ubuntu 10.04 additional note. The EDUS2 program requests that Gtk+ 2.4 is installed.  Ubuntu 10.04 has Gtk+ 2.20 and thus the program will not run.  This is easily fixed by editing line 3 in ~/src/edus2/EDUS2.glade to say <requires lib="gtk+" version="2.20"/> rather than version="2.24"
+
+        cd ~/src/edus2
+        gedit EDUS2.glade
+then change the version for gtk+ on the 3rd line.   Save and exit.]
+
 
 ### Step 4: Configure the program
 
