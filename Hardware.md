@@ -21,9 +21,11 @@ You will likely want to create a more realistic probe for the sim lab.  A few id
 
 ### A first run at an affordable mock-up
 
-![Mock-up probe faked from Pneumostat](http://www.flickr.com/photos/jelcoward/6957798154/)
+[Mock-up probe faked from Pneumostat](http://www.flickr.com/photos/jelcoward/6957798154/)
 
 This is a modified Pneumostat chest tube drain/valve.
+
+
 
 http://www.atriummed.com/en/chest_drainage/pneumostat.asp
 
