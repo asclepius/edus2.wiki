@@ -8,6 +8,11 @@
 
 ## Probe Design
 
+_Important design considerations_
+* The RFID reader works best with the antenna (coil of wire) side facing the RFID card flat on.  Side-on or end-on will likely not work.
+* The original prototype installed in a real probe casing was created by removing the black heat shrink and desoldering the USB connector so the reader was short enough to fit in the case. The connector was resoldered with a few inches of wire so it would fit inconspicuously inside the probe casing.
+
+
 You will likely want to create a more realistic probe for the sim lab.  A few ideas include:
 
 * Cutting one out of wood and fixing the RFID reader to this
