@@ -21,13 +21,9 @@ You will likely want to create a more realistic probe for the sim lab.  A few id
 
 ### A first run at an affordable mock-up
 
-[Mock-up probe faked from Pneumostat](http://www.flickr.com/photos/jelcoward/6957798154/)
+![Mock-up probe faked from Pneumostat](http://farm8.staticflickr.com/7187/6957798154_61002fbed8.jpg)
 
-This is a modified Pneumostat chest tube drain/valve.
-
-
-
-http://www.atriummed.com/en/chest_drainage/pneumostat.asp
+This is a modified [Pneumostat chest tube drain/valve](http://www.atriummed.com/en/chest_drainage/pneumostat.asp).
 
 It looks like a probe if the white connector is cut off (actually I cut it off then drilled out the remainder because it extends inside and prevents the RF reader getting right to the base (the 'top' on the picture on that website).
 
