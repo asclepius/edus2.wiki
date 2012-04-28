@@ -1,1 +1,1 @@
-![Brisbane machine](/images/Brisbane_edus2.jpg)
+![Brisbane machine](https://github.com/asclepius/edus2/raw/gh-pages/images/Brisbane_edus2.jpg)
