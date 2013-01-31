@@ -21,3 +21,5 @@ Once a few scenarios are set up it is extremely simple.
 This process is detailed here:
 
 https://vimeo.com/58593189
+
+<iframe src="http://player.vimeo.com/video/58593189" width="500" height="280" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe> <p><a href="http://vimeo.com/58593189">edus2 quick scan feature</a> from <a href="http://vimeo.com/paulkulyk">Paul Kulyk</a> on <a href="http://vimeo.com">Vimeo</a>.</p>
