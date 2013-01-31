@@ -14,3 +14,6 @@ See the provided [[Installation]] page for an overview of setting up your own sy
 
 Please see the [[Scans]] page for more information. We have a modest collection available for download.
 
+## [[Usage]]
+
+Once things are installed usage is fairly straightforward, scan and enjoy.  However, some of the features need more explanation.  This can be found on the [[Usage]] page.
