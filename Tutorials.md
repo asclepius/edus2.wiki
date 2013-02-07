@@ -1,7 +1,5 @@
 Once this have been set up as per the [[Installation]] page there are a few more new tricks.
 
-[[_TOC_]]
-
 ## New usage model
 
 You can do it the original way and have a pile of cards that you swap out under the mannequin skin or use the new quick add feature.  Once you get a few simulations set up they take only seconds to scan.  The cards can be kept permanently under the mannequin's skin or sewn into a T-shirt and stretched over the mannequin as some have done.
