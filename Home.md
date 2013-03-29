@@ -2,6 +2,10 @@ Welcome to the edus2 wiki.
 
 To edit the wiki, just sign up for a github account [here](https://github.com/signup/free).
 
+## [[Project Summary]]
+
+An overview of what we did and what we hope to achieve.
+
 ## [[Hardware]]
 
 The [[Hardware]] page has a list of required hardware and links to place you can obtain it.  It also includes some suggestions for creating more realistic probes.  Please add your own solutions here so that others might use them.
