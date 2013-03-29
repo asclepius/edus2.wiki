@@ -8,7 +8,7 @@ An overview of what we did and what we hope to achieve.
 
 ## [[System Overview]]
 
-Technical details pertaining to the design.
+Technical overview pertaining to the design and usage.  More details about hardware and installation below.
 
 ## [[Hardware]]
 
