@@ -4,7 +4,7 @@ The <a href="https://github.com/asclepius/edus2/">software</a> is available free
 See the [[Hardware]] page for details on construction materials.
 
 <h2>Usage</h2>
-<p>The steps are outlined here for general usage of the edus<sup>2</sup><sub>TM</sub> system.  As questions arise they will be answered in the <a href="https://github.com/asclepius/edus2/wiki/Installation">wiki</a>.  <a href="#Overview">Skip to the bottom</a> for a video overview.
+<p>The steps are outlined here for general usage of the edus<sup>2</sup><sub>TM</sub> system.  As questions arise they will be answered in the <a href="https://github.com/asclepius/edus2/wiki/Installation">wiki</a>.  [Here](http://vimeo.com/34991434) is a quick video overview.
 </p>
 <h3>Step 0: Set up the scans</h3>
 <p>
