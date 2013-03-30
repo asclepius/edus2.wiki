@@ -3,9 +3,10 @@ The <a href="https://github.com/asclepius/edus2/">software</a> is available free
 
 See the [[Hardware]] page for details on construction materials.
 
-<h2>Usage</h2>
-<p>The steps are outlined here for general usage of the edus<sup>2</sup><sub>TM</sub> system.  As questions arise they will be answered in the <a href="https://github.com/asclepius/edus2/wiki/Installation">wiki</a>.  [Here](http://vimeo.com/34991434) is a quick video overview.
-</p>
+## Usage
+
+The steps are outlined here for general usage of the edus<sup>2</sup><sub>TM</sub> system.  As questions arise they will be answered in the <a href="https://github.com/asclepius/edus2/wiki/Installation">wiki</a>.  [Here](http://vimeo.com/34991434) is a quick video overview.
+
 <h3>Step 0: Set up the scans</h3>
 <p>
 For each scan a card must be set up to trigger it.  Each video will be associated with one unique RFID tag.  Details on this can be found on the <a href="https://github.com/asclepius/edus2/wiki/Installation">wiki</a>.  <i>NOTE: This only has to be performed once.</i>
