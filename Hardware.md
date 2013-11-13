@@ -25,3 +25,7 @@ You will likely want to create a more realistic probe for the sim lab.  A few id
 * [[Original Probe]]
 * [[BC Probe]]
 * [[Brisbane Probe]]
+
+#Other ideas
+
+* Olszynski's [[edus2-costume mashup]]!
