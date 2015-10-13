@@ -1,1 +1,3 @@
-[[_TOC]]
+Sidebar
+
+[[Main]]
