@@ -1,3 +1,3 @@
 Sidebar
 
-[[Main]]
+[[Home]]
