@@ -18,6 +18,7 @@ You will likely want to create a more realistic probe for the sim lab.  A few id
 
 * Cutting one out of wood and fixing the RFID reader to this
 * Resin casting a real probe and embedding the reader inside this.  This would make an excellent probe but is more involved.  If this [little kid](http://blog.makezine.com/2011/01/12/simple-molding-and-casting-for-toy/) can make a resin cast of her toys you can make one of your probe.  _We are not responsible for any probes destroyed in this process!_
+* Emptying out a deodorant stick, cutting out a hole in the "twist end" of the deodorant stick, and then gluing the RFID reader inside the head of the deodorant stick. We found that this method provides a fairly realistic looking probe.
 
 
 #List of probes:
