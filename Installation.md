@@ -8,12 +8,11 @@ Order yourself the stuff listed on the [[Hardware]] page.
 
 ### Step 1: Download and install Ubuntu
 
-This software was originally tested on Ubuntu 11.04 
-[NB: see added notes for installing on (the older) Ubuntu 10.04 LTS (Lucid Lynx)]
+For this tutorial, we will be using Ubuntu 15.10.
 
-* Go [here](http://www.ubuntu.com/download/ubuntu/download) and download the iso file
+* Go [here](http://releases.ubuntu.com/15.10/) and download the _ubuntu-15.10-desktop-amd64.iso_ file
 
-* Burn the iso to a DVD, the method to do this varies with operating system
+* Burn this ISO file to a DVD, or if you're using a laptop without a DVD drive, [copy the installer to a USB key.](https://help.ubuntu.com/community/Installation/FromUSBStickQuick#Put_the_installer_on_a_memory_stick)
 
 * For full details on installing Ubuntu check out the [Ubuntu installation documentation](https://help.ubuntu.com/community/Installation)
 
@@ -23,21 +22,25 @@ This software was originally tested on Ubuntu 11.04
 
 This step requires some knowledge of using linux and the command line, but an attempt has been made to simplify it for the non-hacker
 
-* Open the Terminal application TODO: Insert picture, you may want to update the software sources to make sure any security holes are fixed (you can copy and paste this code into the Terminal if you are viewing this on Ubuntu):
+* Open the Terminal application. You may want to update the software sources to make sure any security holes are fixed (you can copy and paste this code into the Terminal if you are viewing this on Ubuntu):
 
         sudo apt-get update
         sudo apt-get upgrade
 
-* From here you need to run some commands to install the software that the edus2 application needs installed to work.  Mplayer will play the video for us; git is used to download the code from github:
+* From here you need to run a command to install the software that the edus2 application needs installed to work.  Mplayer will play the video for us; git is used to download the code from github. The following command will install both of these programs:
 
-        sudo apt-get install mplayer
-        sudo apt-get install git
+        sudo apt-get install mplayer git
 
-* Test mplayer, the following command should result in a movie player starting:
+* Test mplayer, the following command should result in information on mplayer being shown on screen:
 
         mplayer
 
-[NB: In Ubuntu 10.04 LTS mplayer may not start and you may see a 'relocation' error in the terminal screen.  This is a bug but it is easily worked around by installing a newer version of mplayer.  Go here https://launchpad.net/~rvm/+archive/mplayer and follow the instructions for adding the ppa (Click 'Read about installing') and then install mplayer.  Test again that mplayer works.]
+The information shown should look something like this:
+![mplayer result](https://i.imgur.com/R1u5Kbs.png)
+
+* Lastly, we'll install another component that edus2 requires:
+
+        sudo apt-get install python-gtk2-dev
 
 ### Step 3:  Clone and install the software from github
 
@@ -54,18 +57,10 @@ This step requires some knowledge of using linux and the command line, but an at
         cd ~/src/mplayer.py/
         sudo python setup.py install
 
-* Finally, we can download the videos from github (see the [[Scans]] page for accessing the videos individually:
+* Now we can download the videos from github (see the [[Scans]] page for accessing the videos individually:
         
         cd ~/src/
         git clone https://github.com/asclepius/edus2_video.git
-
-[Ubuntu 10.04 additional note. The EDUS2 program requests that Gtk+ 2.4 is installed.  Ubuntu 10.04 has Gtk+ 2.20 and thus the program will not run.  This is easily fixed by editing line 3 in ~/src/edus2/EDUS2.glade to say requires lib="gtk+" version="2.20" rather than lib="gtk+" version="2.24"
-
-        cd ~/src/edus2
-        gedit EDUS2.glade
-
-then change the version for gtk+ on the 3rd line.   Save and exit.]
-
 
 ### Step 4: Configure the program
 
@@ -85,4 +80,3 @@ Now we need to setup the RFID cards you purchased so that the edus2 software rec
     * Scan the card with your USB connected probe
     * Select the file associated with that name
     * Click "Apply"
-
