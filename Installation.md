@@ -27,7 +27,7 @@ This step requires some knowledge of using linux and the command line, but an at
         sudo apt-get update
         sudo apt-get upgrade
 
-* From here you need to run a command to install the software that the edus2 application needs installed to work.  Mplayer will play the video for us; git is used to download the code from github. The following command will install both of these programs:
+* From here you need to run a command to install the software that the edus2 application needs installed to work.  mplayer will play the video for us; git is used to download the code from github. The following command will install both of these programs:
 
         sudo apt-get install mplayer git
 
