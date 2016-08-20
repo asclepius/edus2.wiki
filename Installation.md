@@ -10,7 +10,7 @@ Order yourself the stuff listed on the [[Hardware]] page.
 
 For this tutorial, we will be using Ubuntu 15.10.
 
-* Go [here](http://releases.ubuntu.com/15.10/) and download the _ubuntu-15.10-desktop-amd64.iso_ file
+* Go [here](http://releases.ubuntu.com/15.10/) and download the _ubuntu-15.10-desktop-amd64.iso_ file. **NOTE: edus2 does NOT work correctly with Ubuntu 16.04, so please do not install Ubuntu 16.04 or newer when trying to use edus2.**
 
 * Burn this ISO file to a DVD, or if you're using a laptop without a DVD drive, [copy the installer to a USB key.](https://help.ubuntu.com/community/Installation/FromUSBStickQuick#Put_the_installer_on_a_memory_stick)
 
