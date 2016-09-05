@@ -62,7 +62,53 @@ The information shown should look something like this:
         cd ~/src/
         git clone https://github.com/asclepius/edus2_video.git
 
-### Step 4: Configure the program
+### [Optional] Step 4: Configuring edus2 for easy launching
+Now that edus2 has been installed, we will create a desktop icon to easily launch the software. This step is optional, so you don't need to follow it if you don't want a desktop icon for edus2.
+
+* First, create a file in /src/edus2/ called **runedus.sh** and put the following code into the file:
+
+
+        #!/bin/bash
+        GTK2_RC_FILES=/home/USERNAME/src/edus2/themes/Clearlooks-DarkCoffee2/gtk-2.0/gtkrc
+        python /home/USERNAME/src/edus2/EDUS2.py
+
+**Be sure to replace all instances of USERNAME in the above code with the username that you use to log into Ubuntu with.**
+
+* Next, close the text editor window and find the file in Files (The filing cabinet icon on the left bar). Left click on the runedus.sh file. Select Properties. Then select Permissions. Check the box titled Execute “Allow executing file as a program”
+
+* Create a file on the desktop called EDUS2.desktop with the following code. Change USERNAME to your account name.
+
+        [Desktop Entry]
+        Encoding=UTF-8
+        Name=EDUS2
+        Comment=Desktop Icon Launcher for EDUS2
+        Icon= 
+        Exec=/home/USERNAME/src/edus2/runedus.sh
+        Terminal=false
+        Type=Application
+
+**Optional: Find a .png icon file to use as the launcher icon. Save the icon to the EDUS2 folder and link it by modifying the "Icon=" line in the code above to the following:**
+
+        Icon=/home/USERNAME/src/edus2/runedus.sh
+
+* Left click on the runedus.sh file on the desktop. Select Properties. Then select Permissions. Check the box titled Execute “Allow executing file as a program”
+* Double click the EDUS2 icon on the desktop to ensure its working. 
+
+### [Optional] Step 5: Configuring edus2 to automatically start on boot
+**For this to work correctly, you must have completed step four above.** We will also go through steps for auto-launching edus2 when the computer starts up. These steps are optional, so don't feel that you need to follow them if you don't want edus2 to start automatically when the computer starts up.
+
+* Click the Search icon on the left bar in Ubuntu (The top icon on the left bar by default)
+
+* Search for "Startup Applications" and then open it.
+
+* Click "Add". Fill in the following information:
+
+        Name: EDUS2
+        Command: /home/USERNAME/src/edus2/runedus.sh
+        Comment: Autostart for edus2.
+
+* Reboot the computer and test to ensure that edus2 autostarts.
+### Step 6: Configure the program
 
 Now we need to setup the RFID cards you purchased so that the edus2 software recognizes them and brings up the scans desired.  
 
