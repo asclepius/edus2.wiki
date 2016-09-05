@@ -101,7 +101,7 @@ Now that edus2 has been installed, we will create a desktop icon to easily launc
 
 * Search for "Startup Applications" and then open it.
 
-* Click "Add". Fill in the following information:
+* Click "Add". Fill in the following information, and make sure that you change USERNAME to your Ubuntu account name:
 
         Name: EDUS2
         Command: /home/USERNAME/src/edus2/runedus.sh
