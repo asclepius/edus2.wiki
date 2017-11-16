@@ -5,6 +5,7 @@
    * Alternate devices should work as long as the operating system recognizes them as a keyboard/human interface device they output a string followed by a newline
 * Compatible 125 kHz RFID tags such as these [wallet-card style](http://www.digikey.ca/product-detail/en/parallax-inc/28141/28141-ND/1774533) ones, or these [disc-shaped](http://www.digikey.ca/products/en/rf-if-and-rfid/rfid-transponders-tags/853?k=32397-nd) ones. We **do NOT** recommend purchasing RFID tags from [Olimex](https://www.olimex.com/), as we've had very poor experiences with their products as well as their customer service.
    * There are 27 scans currently in the default install.  As such ordering at least 30 tags would be a good plan.  If your sim mannequin allows you to use the wallet sized ones under the skin, this is excellent.  If you cannot hide these under the skin, for some or all of your tags, you can use the smaller disc-shaped ones and tape them to the mannequin when you need them.  
+   * The issue with cards not working seems to be related to [Olimex reader](https://www.olimex.com/Products/Modules/RFID/MOD-RFID125/resources/MOD-RFID125.pdf) supporting a specific encoding set, and the Parallax cards having multiple encoding types possible (but not explicitly stated by the supplier which one that batch is using)
 * You will also need a [USB extension cable](http://www.sparkfun.com/products/517)
 
 ## Probe Design
