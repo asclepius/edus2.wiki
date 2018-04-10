@@ -20,6 +20,14 @@ For this build Ive been getting a lot of assistance and advice from The Edus2 Te
 
 1. Display with Vesa Mount holes these come in 2 sizes 100mmx100mm hole distance for large displays and 75mmx75mm hole distance for smaller displays. The Pi 3 case mounts using either M6 or M8 depending on the display. HDMI Input preferable or use an HDMI to VGA Converter _(These sometimes require external power) _  
 
+2. Raspberry Pi3 with SD Card. 
+
+3. Rfid Module + USB to serial converter (generic/ftdi).
+
+4. 3D Printer for the PI case. 
+
+5. Old damaged Ultrasound Probe and a new ultrasound shell.
+
 First step was finding suitable hardware for the purposes listed above, the cheapest and most flexible in terms of configuration is a receiver built by [Jinmuyu](http://www.jinmuyu.com/hf-rfid-modules/jmy5011.html) JMY511 and 3cmx3cm antenna.
 
 Second step was configuring the receiver to use serial communication and working out how to communicate with the device to change all the settings.
