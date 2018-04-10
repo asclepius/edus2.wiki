@@ -38,7 +38,7 @@ To use an original probe cable cover the mini-USB needs to be cut and threaded t
 <img src="https://farm5.staticflickr.com/4647/25489307918_f04818917e.jpg" width="200" height="325" alt="Edus2">
 <img src="https://farm5.staticflickr.com/4726/38650679124_40d11feece.jpg" width="200" height="325" alt="Edus2">
 
-Fit all the electronics into a probe. I did find that glue on the antenna hinders the reception so had to remove the majority of it from the antenna. I ended up soldering another chip with thicker gauge wire which resolved the reception problems that were intermittent. I also used some black silicone and let it set for 24 hours on the top 
+Fit all the electronics into a probe. I did find that glue on the antenna hinders the reception so had to remove the majority of it from the antenna. I ended up soldering another chip with thicker gauge wire which resolved the reception problems that were intermittent.
 
 <img src="https://farm5.staticflickr.com/4729/39358083861_2df15efb79.jpg" width="200" height="325" alt="Edus2">
 <img src="https://farm1.staticflickr.com/884/39563942100_a9ac84c78b.jpg" width="200" height="325" alt="Rewire">
