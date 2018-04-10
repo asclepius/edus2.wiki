@@ -28,15 +28,15 @@ Second step was configuring the receiver to use serial communication and working
 
 Solder the the antenna onto the RFID probe and get the FTDI Serial-USB chip working. The black and red wires carry 5v from the USB FTDI Chip, the red is shorted for the selection of serial communication as opposed to i2c. Blue and green are your TX/RX serial communication wires. 
 
-<img src="https://farm5.staticflickr.com/4686/25489307948_d18e0927e9.jpg" width="300" height="425" alt="RFID Module">
-<img src="https://farm5.staticflickr.com/4685/39328793912_cc65510be2.jpg" width="300" height="425" alt="Edus2">
-<img src="https://farm5.staticflickr.com/4642/24494109917_5d79952380.jpg" width="300" height="425" alt="Edus2">
+<img src="https://farm5.staticflickr.com/4686/25489307948_d18e0927e9.jpg" width="200" height="325" alt="RFID Module">
+<img src="https://farm5.staticflickr.com/4685/39328793912_cc65510be2.jpg" width="200" height="325" alt="Edus2">
+<img src="https://farm5.staticflickr.com/4642/24494109917_5d79952380.jpg" width="200" height="325" alt="Edus2">
 
 To use an original probe cable cover the mini-USB needs to be cut and threaded through the housing and then soldered as below.
 
-<img src="https://farm5.staticflickr.com/4587/38481020095_dc7b298831.jpg" width="300" height="425" alt="Edus2">
-<img src="https://farm5.staticflickr.com/4647/25489307918_f04818917e.jpg" width="300" height="425" alt="Edus2">
-<img src="https://farm5.staticflickr.com/4726/38650679124_40d11feece.jpg" width="300" height="425" alt="Edus2">
+<img src="https://farm5.staticflickr.com/4587/38481020095_dc7b298831.jpg" width="200" height="325" alt="Edus2">
+<img src="https://farm5.staticflickr.com/4647/25489307918_f04818917e.jpg" width="200" height="325" alt="Edus2">
+<img src="https://farm5.staticflickr.com/4726/38650679124_40d11feece.jpg" width="200" height="325" alt="Edus2">
 
 Fit all the electronics into a probe. I did find that glue on the antenna hinders the reception so had to remove the majority of it from the antenna. I ended up soldering another chip with thicker gauge wire which resolved the reception problems that were intermittent. I also used some black silicone and let it set for 24 hours on the top 
 
@@ -46,14 +46,14 @@ Fit all the electronics into a probe. I did find that glue on the antenna hinder
 
 Pi Case 3D Printed from [Thingiverse](https://www.thingiverse.com/download:2005320)
 
-<img src="https://farm1.staticflickr.com/815/26502089597_ef4266fc59.jpg" width="425" height="300" alt="Pi in case">
-<img src="https://farm1.staticflickr.com/888/40660037784_950cb0e08e.jpg" width="425" height="300" alt="Pi on monitor">
+<img src="https://farm1.staticflickr.com/815/26502089597_ef4266fc59.jpg" width="325" height="200" alt="Pi in case">
+<img src="https://farm1.staticflickr.com/888/40660037784_950cb0e08e.jpg" width="325" height="200" alt="Pi on monitor">
 
 
 Inserted Laerdal Tags into the new 3G RFID compatible skin, had to make a very small incision to slide the tags in place. Make sure you use an oral TAG next to the arm or it will create interference when running the manikin. Alternatively disable SimMan3G RFID altogether. 
 
-<img src="https://farm5.staticflickr.com/4683/39328978372_0bfa16a49a.jpg" width="425" height="300" alt="Laerdal Rfid Tags">
-<img src="https://farm5.staticflickr.com/4681/38481018705_5217395351.jpg" width="425" height="300" alt="Edus2">
+<img src="https://farm5.staticflickr.com/4683/39328978372_0bfa16a49a.jpg" width="200" height="325" alt="Laerdal Rfid Tags">
+<img src="https://farm5.staticflickr.com/4681/38481018705_5217395351.jpg" width="200" height="325" alt="Edus2">
 
 Modified the code and mode of the RFID receiver to kill the video when the probe stops receiving a signal from the Tag. Little bit buggy but seems to work well enough for effective use in Simulation. 
 
