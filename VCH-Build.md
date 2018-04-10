@@ -40,9 +40,9 @@ To use an original probe cable cover the mini-USB needs to be cut and threaded t
 
 Fit all the electronics into a probe. I did find that glue on the antenna hinders the reception so had to remove the majority of it from the antenna. I ended up soldering another chip with thicker gauge wire which resolved the reception problems that were intermittent. I also used some black silicone and let it set for 24 hours on the top 
 
-<img src="https://farm5.staticflickr.com/4729/39358083861_2df15efb79.jpg" width="300" height="425" alt="Edus2">
-<img src="https://farm1.staticflickr.com/884/39563942100_a9ac84c78b.jpg" width="300" height="425" alt="Rewire">
-<img src="https://farm5.staticflickr.com/4689/38650696934_5f612109c5.jpg" width="300" height="425"  alt="Untitled">
+<img src="https://farm5.staticflickr.com/4729/39358083861_2df15efb79.jpg" width="200" height="325" alt="Edus2">
+<img src="https://farm1.staticflickr.com/884/39563942100_a9ac84c78b.jpg" width="200" height="325" alt="Rewire">
+<img src="https://farm5.staticflickr.com/4689/38650696934_5f612109c5.jpg" width="200" height="325"  alt="Untitled">
 
 Pi Case 3D Printed from [Thingiverse](https://www.thingiverse.com/download:2005320)
 
