@@ -1,6 +1,6 @@
 [VCH Coastal Simulation Program](http://www.vch.ca/for-health-professionals/education/coastal-simulation-program)
 
-For any information, suggestions, or advice regarding this build please feel free to email: mark.searra@vch.ca
+For any information, suggestions, or advice regarding this build please feel free to email: mark.searra@vch.ca or Christina.choung@vch.ca
 
 For this build Ive been getting a lot of assistance and advice from The Edus2 Team, Jeff at Victoria and Chris from Interior Health who both have already built and implemented their own versions. 
 
